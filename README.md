@@ -177,6 +177,16 @@ http://localhost:5000/api-docs/
 
 The documentation covers authentication, subscription plans and subscription management.
 
+### Live Deployment
+
+The Subscription Management API is deployed on Render.
+
+- **Live API:** https://subscription-management-api-aen9.onrender.com/
+- **Health Check:** https://subscription-management-api-aen9.onrender.com/api/health
+- **Swagger API Documentation:** https://subscription-management-api-aen9.onrender.com/api-docs/
+
+**Note:** The Render free instance may spin down after inactivity. The first request after a period of inactivity may take longer to respond.
+
 ## API Endpoints
 
 ### Authentication
